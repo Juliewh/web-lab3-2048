@@ -206,6 +206,7 @@ button:disabled {
   border-radius: 6px;
   font-size: clamp(1.25rem, 6vw, 2rem);
   font-weight: bold;
+  will-change: transform, scale, opacity;
 }
 
 .cell-empty {
