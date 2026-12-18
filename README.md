@@ -31,3 +31,5 @@
 HTML, CSS и чистый JavaScript. Для сохранения партии и таблицы рекордов используется `localStorage`. Сторонние библиотеки и фреймворки не применяются.
 
 ## [Деплой](https://juliewh.github.io/web-lab3-2048/)
+
+## [Видеодемонстрация рабочего приложения](https://drive.google.com/file/d/1vk4THPo8OkuhZxtOWC7l1yKvBAm9esDu/view?usp=sharing)
